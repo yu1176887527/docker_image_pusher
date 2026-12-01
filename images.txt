@@ -1,2 +1,3 @@
 #--platform linux/arm64
-postgres:18-alpine
+registry.highgo.com/hgdb/hgdb:9.0.5.1
+registry.highgo.com/hgdb/hgdb:4.5
